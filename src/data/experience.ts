@@ -1,4 +1,4 @@
-import type { ExperienceItem } from '../types';
+import type {ExperienceItem} from "../types";
 
 export const experienceList: ExperienceItem[] = [
   {
@@ -12,9 +12,16 @@ export const experienceList: ExperienceItem[] = [
       "Developed and maintained RESTful APIs to support application integration and user-facing features.",
       "Built CI/CD workflows to automate testing and deployment for machine learning components.",
       "Collaborated with frontend developers to integrate backend services.",
-      "Participated in project-based learning related to AI engineering, backend systems, and deployment workflows."
+      "Participated in project-based learning related to AI engineering, backend systems, and deployment workflows.",
     ],
-    technologies: ["Python", "REST API", "AI Engineering", "CI/CD", "Backend Development", "Machine Learning"]
+    technologies: [
+      "Python",
+      "REST API",
+      "AI Engineering",
+      "CI/CD",
+      "Backend Development",
+      "Machine Learning",
+    ],
   },
   {
     id: "exp-itcc-itpln",
@@ -28,26 +35,38 @@ export const experienceList: ExperienceItem[] = [
       "Assisted with technical setup and data management for laboratory operations.",
       "Provided support for MOS, MCF, and MTCNA certification activities.",
       "Served as an MC and committee member during training events.",
-      "Helped prepare laboratory equipment, participant data, and technical requirements."
+      "Helped prepare laboratory equipment, participant data, and technical requirements.",
     ],
-    technologies: ["Technical Support", "Data Management", "Laboratory Support", "Networking", "Microsoft Office", "Event Operations"]
+    technologies: [
+      "Technical Support",
+      "Data Management",
+      "Laboratory Support",
+      "Networking",
+      "Microsoft Office",
+      "Event Operations",
+    ],
   },
   {
     id: "exp-evermos",
-    position: "Web Developer",
+    position: "Project Based Intern Backend Developer",
     organization: "Evermos",
     period: "2024",
     type: "Project-Based Internship",
     location: "Remote",
     description: [
-      "Built RESTful APIs for an e-commerce web application.",
-      "Developed server-side functionality using PHP.",
+      "Built RESTful APIs for an e-commerce project web services.",
+      "Developed server-side functionality using Golang.",
       "Managed MySQL database schemas and queries.",
       "Used GitLab for version control and development workflows.",
-      "Optimized database queries and backend logic.",
-      "Supported application deployment and project reliability."
     ],
-    technologies: ["PHP", "MySQL", "REST API", "GitLab", "Web Development", "E-Commerce"]
+    technologies: [
+      "Golang",
+      "MySQL",
+      "REST API",
+      "GitLab",
+      "Web Development",
+      "E-Commerce",
+    ],
   },
   {
     id: "exp-pt-tcp",
@@ -61,8 +80,14 @@ export const experienceList: ExperienceItem[] = [
       "Assisted with repairing damaged production equipment.",
       "Collaborated with the production team to resolve technical problems.",
       "Helped maintain continuous and reliable equipment operations.",
-      "Performed technical and administrative data-related tasks."
+      "Performed technical and administrative data-related tasks.",
     ],
-    technologies: ["Preventive Maintenance", "Technical Troubleshooting", "Equipment Maintenance", "Team Collaboration", "Data Administration"]
-  }
+    technologies: [
+      "Preventive Maintenance",
+      "Technical Troubleshooting",
+      "Equipment Maintenance",
+      "Team Collaboration",
+      "Data Administration",
+    ],
+  },
 ];
