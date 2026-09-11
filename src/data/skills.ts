@@ -10,13 +10,13 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "DATABASE",
     skills: [
-      "MySQL", "PostgreSQL", "SQLite", "MongoDB", "Redis", "SQLAlchemy", "Alembic"
+      "MySQL", "PostgreSQL", "pgvector", "SQLite", "MongoDB", "Redis", "SQLAlchemy", "Alembic"
     ]
   },
   {
     title: "AI AND DATA",
     skills: [
-      "Machine Learning", "AI Engineering", "Large Language Models (LLM)", "TensorFlow", "KerasCV", "OpenCV", "Natural Language Processing", "Computer Vision", "Pandas", "NumPy", "MLflow"
+      "Machine Learning", "AI Engineering", "Large Language Models (LLM)", "RAG & Vector Search", "n8n Automation", "Aspect-Based Sentiment Analysis", "TensorFlow", "KerasCV", "OpenCV", "Natural Language Processing", "Computer Vision", "Pandas", "NumPy", "MLflow"
     ]
   },
   {

@@ -3,6 +3,91 @@ import type { ProjectItem } from '../types';
 export const projectsList: ProjectItem[] = [
   // FEATURED PROJECTS
   {
+    id: "marketplace-review-intelligence",
+    title: "Marketplace Review Intelligence",
+    subtitle: "SaaS AI-Powered E-Commerce Aspect Sentiment & Health Platform",
+    category: "Artificial Intelligence",
+    projectType: "Full-Stack SaaS AI Platform",
+    description: "A SaaS BI platform that ingests customer reviews from Shopee, Tokopedia, and Lazada, running aspect-based sentiment analysis and AI recommendations via Google Gemini 3.5 Flash.",
+    detailedDescription: "Marketplace Review Intelligence is an end-to-end full-stack SaaS platform designed for sellers and brand managers. It ingests live customer reviews across Southeast Asian marketplaces using multi-connector scrapers (`curl_cffi`, Syphoon API), calculates an objective Product Health Score & Priority Engine across 15 operational severity aspects, and generates executive action summaries using Google Gemini 3.5 Flash with multi-model cascade LLM fallbacks (Gemini Flash -> Gemini Flash-Lite -> Qwen 3.7).",
+    mainFeatures: [
+      "Multi-Marketplace ingestion connectors for Shopee, Tokopedia, & Lazada",
+      "Product Health Score (0–100) & objective rating breakdown formulas",
+      "Deterministic Priority Engine for 15 operational severity aspects",
+      "Google Gemini 3.5 Flash AI Executive Summary & tactical action plans (100% Bahasa Indonesia)",
+      "Cascade LLM fallback router (Gemini 3.5 Flash -> Flash-Lite -> Qwen 3.7 -> Deterministic)",
+      "Interactive Review Explorer with keyword, rating, & sentiment filtering"
+    ],
+    engineeringFocus: [
+      "Aspect-Based Sentiment Analysis (ABSA)",
+      "Multi-Marketplace Ingestion Architecture",
+      "LLM Cascade Fallback Routing",
+      "FastAPI Async API Design",
+      "Interactive React 19 BI Dashboard"
+    ],
+    techStack: [
+      "Python", "FastAPI", "React 19", "TypeScript", "Tailwind CSS v4", "MySQL", "Google Gemini AI", "Qwen 3.7", "curl_cffi", "SQLAlchemy"
+    ],
+    githubUrl: "https://github.com/pramudya-27/marketplace-intelligence-review.git",
+    isFeatured: true
+  },
+  {
+    id: "n8n-ai-poster-generator",
+    title: "AI Product Poster Edit Generator",
+    subtitle: "n8n & LLM Visual RAG E-Commerce Poster Pipeline",
+    category: "Artificial Intelligence",
+    projectType: "AI Automation Workflow",
+    description: "Automated e-commerce product poster generation workflow using n8n, Gemini Vision, PostgreSQL Vector Search (RAG), and Qwen3 via Telegram Bot.",
+    detailedDescription: "An end-to-end AI automation workflow built on n8n that processes motorcycle spare part photos sent via Telegram. Uses Gemini Vision for multi-modal image identification, PostgreSQL pgvector RAG for catalog matching, and Qwen3 to generate 1:1 square branded e-commerce marketing posters with automatic text overlays.",
+    mainFeatures: [
+      "Telegram Bot trigger for photo upload & product ingestion",
+      "Gemini Vision multi-modal spare part identification",
+      "PostgreSQL Vector Search (pgvector RAG) catalog matching",
+      "Qwen3 LLM advertising copy & layout text generation",
+      "Automated 1:1 square poster generation with custom branding & overlay",
+      "n8n visual workflow orchestration canvas"
+    ],
+    engineeringFocus: [
+      "n8n Workflow Automation",
+      "Multi-modal AI Vision",
+      "Vector Search & RAG Architecture",
+      "LLM Integration & Prompting",
+      "Telegram Bot Orchestration"
+    ],
+    techStack: [
+      "n8n", "Python", "Gemini Vision", "PostgreSQL", "pgvector", "RAG", "Qwen3", "Telegram Bot API"
+    ],
+    githubUrl: "https://github.com/pramudya-27/n8n-ai-poster-editing-generate.git",
+    isFeatured: true
+  },
+  {
+    id: "pans-company-profile",
+    title: "PANS Company Profile & CMS",
+    subtitle: "Enterprise Corporate Portal with Headless Content Management",
+    category: "Backend",
+    projectType: "Full-Stack Web & CMS Application",
+    description: "A corporate company profile platform built with a clear architectural separation between a public-facing frontend and a dedicated administrative Content Management System (CMS).",
+    detailedDescription: "PANS Company Profile provides a modern, responsive public web portal for presenting company services, portfolio items, and corporate background, accompanied by a dedicated CMS admin dashboard for managing site content, user access, and dynamic publishing workflows.",
+    mainFeatures: [
+      "Decoupled Frontend public company showcase portal",
+      "Admin Content Management System (CMS) dashboard",
+      "Dynamic content management for services, portfolio, & company news",
+      "Role-based access control & content publishing workflow",
+      "Clean git branching strategy separating FE and CMS modules"
+    ],
+    engineeringFocus: [
+      "Decoupled Web Architecture",
+      "CMS Administrative Workflow",
+      "RESTful API & Database Integration",
+      "Responsive UI Component Design"
+    ],
+    techStack: [
+      "React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MySQL", "Git"
+    ],
+    githubUrl: "https://github.com/pramudya-27/pans-company-profile.git",
+    isFeatured: true
+  },
+  {
     id: "pintartani-ai",
     title: "PintarTani AI",
     subtitle: "AI Digital Assistant for Agriculture & Harvest Optimization",
