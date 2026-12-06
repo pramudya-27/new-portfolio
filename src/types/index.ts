@@ -56,11 +56,18 @@ export type ProjectCategory =
   | 'Mobile'
   | 'Data Engineering';
 
+export interface ProjectAdditionalLink {
+  label: string;
+  url: string;
+  type?: 'demo' | 'docs' | 'admin' | 'repo';
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
   subtitle?: string;
   category: ProjectCategory;
+  secondaryCategories?: ProjectCategory[];
   projectType: string;
   description: string;
   detailedDescription?: string;
@@ -71,6 +78,7 @@ export interface ProjectItem {
   githubUrl?: string;
   liveDemoUrl?: string;
   caseStudyUrl?: string;
+  additionalLinks?: ProjectAdditionalLink[];
 }
 
 export interface SkillCategory {

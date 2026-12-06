@@ -58,6 +58,14 @@ export const ProjectDetailPage = () => {
             <span className="text-xs font-mono text-neon border border-neon/30 px-3 py-1 rounded bg-neon/10 font-medium">
               {project.category}
             </span>
+            {project.secondaryCategories?.map((sec) => (
+              <span
+                key={sec}
+                className="text-xs font-mono text-gray-300 border border-white/10 px-3 py-1 rounded bg-charcoal-light"
+              >
+                {sec}
+              </span>
+            ))}
             <span className="text-xs font-mono text-gray-300 border border-white/10 px-3 py-1 rounded bg-charcoal-light">
               {project.projectType}
             </span>
@@ -112,6 +120,18 @@ export const ProjectDetailPage = () => {
                 Launch Live Demo Application
               </a>
             )}
+            {project.additionalLinks?.map((link, idx) => (
+              <a
+                key={idx}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-3 border border-white/15 bg-charcoal-light text-gray-200 hover:border-neon hover:text-neon font-bold rounded-lg transition-colors flex items-center gap-2 text-sm"
+              >
+                {link.type === 'docs' ? <Terminal size={17} /> : <ExternalLink size={17} />}
+                {link.label}
+              </a>
+            ))}
           </div>
         </motion.div>
 

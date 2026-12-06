@@ -4,25 +4,25 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "BACKEND DEVELOPMENT",
     skills: [
-      "Python", "PHP", "Golang", "Laravel", "Flask", "FastAPI", "RESTful API", "Backend Architecture", "Authentication", "WebSocket"
+      "Python", "PHP", "Golang", "Laravel", "Flask", "FastAPI", "Strapi CMS", "Pydantic", "RESTful API", "Backend Architecture", "Authentication", "WebSocket", "Midtrans Payment Gateway"
     ]
   },
   {
     title: "DATABASE",
     skills: [
-      "MySQL", "PostgreSQL", "pgvector", "SQLite", "MongoDB", "Redis", "SQLAlchemy", "Alembic"
+      "MySQL", "PostgreSQL", "pgvector", "SQLite", "MongoDB", "Redis", "SQLAlchemy", "Alembic", "Kimball Star Schema"
     ]
   },
   {
     title: "AI AND DATA",
     skills: [
-      "Machine Learning", "AI Engineering", "Large Language Models (LLM)", "RAG & Vector Search", "n8n Automation", "Aspect-Based Sentiment Analysis", "TensorFlow", "KerasCV", "OpenCV", "Natural Language Processing", "Computer Vision", "Pandas", "NumPy", "MLflow"
+      "Machine Learning", "AI Engineering", "PyTorch", "Hugging Face Transformers", "Large Language Models (LLM)", "RAG & Vector Search", "n8n Automation", "Aspect-Based Sentiment Analysis", "TensorFlow", "KerasCV", "OpenCV", "Scikit-learn", "Natural Language Processing", "Computer Vision", "ETL & Data Warehousing", "Pandas", "NumPy", "MLflow"
     ]
   },
   {
     title: "DEVOPS AND CLOUD",
     skills: [
-      "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "GitLab", "CI/CD", "Linux", "AWS Cloud Essentials", "Prometheus", "Grafana"
+      "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "GitLab", "CI/CD", "Linux", "AWS Cloud Essentials", "Cloudflare", "Vercel", "Hugging Face Spaces", "Prometheus", "Grafana"
     ]
   },
   {
@@ -34,7 +34,7 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "FRONTEND SUPPORT",
     skills: [
-      "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Blade"
+      "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "GSAP", "Framer Motion", "Vite", "Blade"
     ]
   }
 ];

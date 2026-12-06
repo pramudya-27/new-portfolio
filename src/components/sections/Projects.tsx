@@ -19,11 +19,11 @@ export const Projects = () => {
     'Data Engineering'
   ];
 
+  const matchesCategory = (project: ProjectItem, cat: ProjectCategory) =>
+    cat === 'All' || project.category === cat || Boolean(project.secondaryCategories?.includes(cat));
+
   // Filter projects by category
-  const filteredProjects = projectsList.filter((project) => {
-    if (activeCategory === 'All') return true;
-    return project.category === activeCategory;
-  });
+  const filteredProjects = projectsList.filter((project) => matchesCategory(project, activeCategory));
 
   const featuredProjects = filteredProjects.filter((p) => p.isFeatured);
   const moreProjects = filteredProjects.filter((p) => !p.isFeatured);
@@ -383,6 +383,18 @@ export const Projects = () => {
                     Launch Live Demo
                   </a>
                 )}
+                {selectedProject.additionalLinks?.map((link, idx) => (
+                  <a
+                    key={idx}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2.5 border border-white/15 bg-charcoal-light text-gray-200 hover:border-neon hover:text-neon font-bold rounded-lg transition-colors flex items-center gap-2 text-sm"
+                  >
+                    <ExternalLink size={15} />
+                    {link.label}
+                  </a>
+                ))}
               </div>
             </motion.div>
           </div>

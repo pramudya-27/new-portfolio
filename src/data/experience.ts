@@ -2,6 +2,27 @@ import type {ExperienceItem} from "../types";
 
 export const experienceList: ExperienceItem[] = [
   {
+    id: "exp-flyrank-ai",
+    position: "Backend AI Engineer",
+    organization: "FlyRank AI",
+    period: "Jul 2026 – Sep 2026",
+    type: "Internship",
+    location: "Remote",
+    description: [
+      "Developed the Image Relevance & Auto-Tagging capstone project for automated, high-precision visual content classification and annotation.",
+      "Completed 10 technical assignments covering backend system integration and applied AI technologies.",
+    ],
+    technologies: [
+      "Python",
+      "Backend Development",
+      "AI Engineering",
+      "Computer Vision",
+      "Image Classification",
+      "Auto-Tagging",
+      "API Integration",
+    ],
+  },
+  {
     id: "exp-pijak-ibm",
     position: "AI Engineer Cohort",
     organization: "Pijak x IBM SkillsBuild",

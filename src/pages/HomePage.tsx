@@ -12,7 +12,7 @@ import { projectsList } from '../data/projects';
 import { ArrowRight, Code, ExternalLink, Layers, Sparkles } from 'lucide-react';
 
 export const HomePage = () => {
-  const featuredProjects = projectsList.filter(p => p.isFeatured).slice(0, 4);
+  const featuredProjects = projectsList.filter(p => p.isFeatured).slice(0, 6);
 
   return (
     <>
@@ -40,7 +40,7 @@ export const HomePage = () => {
                 Featured <span className="text-neon">Projects</span>
               </h2>
               <p className="text-gray-400 max-w-2xl text-sm md:text-base">
-                Key backend, computer vision, IoT, microservices, and DevOps projects. Visit the dedicated project pages to explore full details and repositories.
+                Key backend systems, LLM &amp; NLP pipelines, Kimball Star Schema ETL warehouses, AI automation workflows, IoT monitoring, and DevOps deployments. Visit the dedicated project pages to explore full details and repositories.
               </p>
             </div>
 
@@ -62,14 +62,24 @@ export const HomePage = () => {
                 initial={{ opacity: 0, y: 25 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                transition={{ duration: 0.5, delay: index * 0.08 }}
                 className="glass-card p-6 md:p-8 flex flex-col justify-between border-white/10 hover:border-neon/50 group transition-all duration-300"
               >
                 <div>
-                  <div className="flex justify-between items-start mb-4 gap-2">
-                    <span className="text-xs font-mono text-neon border border-neon/30 px-2.5 py-0.5 rounded bg-neon/10 font-medium">
-                      {project.category}
-                    </span>
+                  <div className="flex flex-wrap justify-between items-start mb-4 gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="text-xs font-mono text-neon border border-neon/30 px-2.5 py-0.5 rounded bg-neon/10 font-medium">
+                        {project.category}
+                      </span>
+                      {project.secondaryCategories?.slice(0, 1).map((sec) => (
+                        <span
+                          key={sec}
+                          className="text-[11px] font-mono text-gray-300 border border-white/10 px-2 py-0.5 rounded bg-charcoal-light"
+                        >
+                          {sec}
+                        </span>
+                      ))}
+                    </div>
                     <span className="text-xs font-mono text-gray-400 border border-white/5 px-2.5 py-0.5 rounded bg-charcoal-light">
                       {project.projectType}
                     </span>
@@ -84,9 +94,27 @@ export const HomePage = () => {
                     </p>
                   )}
 
-                  <p className="text-gray-300 text-sm mb-6 leading-relaxed">
+                  <p className="text-gray-300 text-sm mb-5 leading-relaxed">
                     {project.description}
                   </p>
+
+                  {/* Tech Stack Preview */}
+                  <div className="flex flex-wrap gap-1.5 mb-6">
+                    {project.techStack.slice(0, 5).map((tech, i) => (
+                      <span
+                        key={i}
+                        className="text-[11px] font-mono text-gray-400 flex items-center gap-1 bg-charcoal-light/70 px-2 py-0.5 rounded border border-white/5"
+                      >
+                        <span className="w-1 h-1 rounded-full bg-neon"></span>
+                        {tech}
+                      </span>
+                    ))}
+                    {project.techStack.length > 5 && (
+                      <span className="text-[11px] font-mono text-neon/80 bg-neon/5 px-2 py-0.5 rounded border border-neon/20">
+                        +{project.techStack.length - 5} more
+                      </span>
+                    )}
+                  </div>
                 </div>
 
                 <div className="pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-4 mt-auto">
@@ -132,7 +160,7 @@ export const HomePage = () => {
               to="/projects"
               className="inline-flex items-center gap-2 px-8 py-4 border border-neon/50 text-neon hover:bg-neon hover:text-charcoal-base font-bold text-sm rounded-lg transition-all duration-300"
             >
-              Explore All 14 Projects on Dedicated Page
+              Explore All {projectsList.length} Projects on Dedicated Page
               <ArrowRight size={16} />
             </Link>
           </div>
